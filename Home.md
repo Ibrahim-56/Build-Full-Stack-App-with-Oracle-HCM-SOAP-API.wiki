@@ -71,3 +71,32 @@ Add circuit breaker pattern
 Monitor API usage and limits
 
 This full-stack application provides a complete solution for integrating with Oracle HCM SOAP API. Remember to adjust the SOAP request/response handling based on your specific Oracle HCM instance and WSDL structure.
+backend Structure:
+backend/
+├── src/
+│   ├── controllers/
+│   │   └── hcmController.js
+│   ├── services/
+│   │   ├── soapService.js
+│   │   └── authService.js
+│   ├── config/
+│   │   └── oracleConfig.js
+│   ├── routes/
+│   │   └── hcmRoutes.js
+│   └── app.js
+└── package.json
+Frontend Structure:
+frontend/
+├── src/
+│   ├── components/
+│   │   ├── EmployeeList.jsx
+│   │   ├── EmployeeForm.jsx
+│   │   └── EmployeeDetail.jsx
+│   ├── services/
+│   │   └── api.js
+│   ├── pages/
+│   │   ├── Dashboard.jsx
+│   │   └── Employees.jsx
+│   ├── App.js
+│   └── index.js
+└── package.json
